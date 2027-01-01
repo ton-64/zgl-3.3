@@ -1,7 +1,7 @@
 .{
     .name = .gl_3_3,
     .version = "0.0.0",
-    .fingerprint = 0x2f61c2ec66e14d8b,
+    .fingerprint = 0xcf4160bd864b05b2,
     .minimum_zig_version = "0.17.0",
     .dependencies = .{},
     .paths = .{
